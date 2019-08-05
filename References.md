@@ -6,12 +6,15 @@
 - Ubuntu install apache spark via apt-get - https://stackoverflow.com/questions/45276984/ubuntu-install-apache-spark-via-apt-get
 - Installing Apache Spark on Ubuntu 17.10 - https://linuxhint.com/install-apache-spark-ubuntu-17-10/
 - How to Install Spark on Ubuntu - https://www.knowledgehut.com/blog/big-data/install-spark-on-ubuntu
+- Install Zeppelin in Ubuntu systems - https://gist.github.com/pratos/b2e2937106980a867d0558cba46241b1
+- Dockerfile for apache/zeppelin - https://hub.docker.com/r/apache/zeppelin/dockerfile
+- Spark Cluster with Docker & docker-compose - https://github.com/mvillarrealb/docker-spark-cluster
 
 ## Apache Zeppelin
 When I want to do some analysis and graphing on the [Job Postings I have scraped](https://github.com/JohnnyFoulds/scrape-indeed/tree/master/ScrapeJobPostings/output) have a look at the [From Idea to Product: Customer Profiling in Apache Zeppelin with PySpark](https://www.youtube.com/watch?v=K2ZMU2VV9OM) video for some ideas how Zeppelin is used which is what I also had originally planned.
 
 ### Notebook storage in git
-When I start working with Zeppelin I will want to version control my Notbooks, refer to the following on how it is configured:
+When I start working with Zeppelin I will want to version control my Notebooks, refer to the following on how it is configured:
 https://zeppelin.apache.org/docs/0.7.0/storage/storage.html
 
 Also refer to the following on specifically setting it up for GitHub which is what I would want to use:
