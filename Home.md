@@ -1,1 +1,1 @@
-Welcome to the spark-dev wiki!
+At the moment there is not much to see here, but have a look at the [References](References) page where information is contained both relevant to the current project, and for ideas for future projects.
