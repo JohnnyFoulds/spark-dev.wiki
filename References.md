@@ -9,7 +9,7 @@ Also refer to the project structure that was used which may be relevant to the c
 [[https://miro.medium.com/max/700/1*QHJhTnHIb_T6BbHpWe9RYQ.png]]
 
 The GitHub repository is located here:
-https://miro.medium.com/max/700/1*QHJhTnHIb_T6BbHpWe9RYQ.png
+https://github.com/mvillarrealb/docker-spark-cluster
 
 ### HDInsight
 Have a look at the [Microsoft Azrue Quickstart](https://docs.microsoft.com/en-us/azure/hdinsight/spark/apache-spark-jupyter-spark-sql) on how to create a Spark cluster on Azure.
