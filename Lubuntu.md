@@ -11,6 +11,7 @@ apt dist-upgrade
 After creating a snapshot the next step is to install the VMWare tools. Since there is a open-vm-tools packages available this is installed:
 ```
 sudo apt-get install open-vm-tools
+sudo apt-get install open-vm-tools-desktop
 ```
 
 ## Install Docker
