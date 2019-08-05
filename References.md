@@ -9,6 +9,8 @@
 - Install Zeppelin in Ubuntu systems - https://gist.github.com/pratos/b2e2937106980a867d0558cba46241b1
 - Dockerfile for apache/zeppelin - https://hub.docker.com/r/apache/zeppelin/dockerfile
 - Spark Cluster with Docker & docker-compose - https://github.com/mvillarrealb/docker-spark-cluster
+- Running Apache Zeppelin On Docker - http://bigdatums.net/2017/02/26/running-apache-zeppelin-on-docker/
+- Docker Image for Apache Zeppelin Releases - http://zeppelin.apache.org/docs/0.8.0/setup/deployment/docker.html
 
 ## Notepad++ Unix Line Endings
 For Dockerfiles or .sh scripts if you edit them in Notepad++ make sure they have Unix line endings:
