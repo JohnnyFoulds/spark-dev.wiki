@@ -11,6 +11,7 @@
 - Spark Cluster with Docker & docker-compose - https://github.com/mvillarrealb/docker-spark-cluster
 - Running Apache Zeppelin On Docker - http://bigdatums.net/2017/02/26/running-apache-zeppelin-on-docker/
 - Docker Image for Apache Zeppelin Releases - http://zeppelin.apache.org/docs/0.8.0/setup/deployment/docker.html
+- Building a Graph Data Pipeline With Zeppelin Spark and Neo4j - https://towardsdatascience.com/building-a-graph-data-pipeline-with-zeppelin-spark-and-neo4j-8b6b83f4fb70
 
 ## Notepad++ Unix Line Endings
 For Dockerfiles or .sh scripts if you edit them in Notepad++ make sure they have Unix line endings:

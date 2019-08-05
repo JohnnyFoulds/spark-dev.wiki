@@ -12,6 +12,8 @@ docker run -p 8080:8080 --rm \
 
 docker run -p 8080:8080 — rm -v $PWD/logs:/logs -v $PWD/notebook:/notebook -e ZEPPELIN_LOG_DIR=’/logs’ -e ZEPPELIN_NOTEBOOK_DIR=’/notebook’ — name zeppelin apache/zeppelin:0.7.2
 
+
+ -- remember port forwarding in virtuabox if quickstart terminal is used - put image
 Simple test:
 ```
 val nums = Array(1,2,3,5,6)
