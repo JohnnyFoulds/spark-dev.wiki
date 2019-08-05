@@ -5,11 +5,11 @@ For setting up Apache Spark in distributed review the relevant section on the [A
 The following article covers creating Standalone Apache Spark Cluster in Docker containers:
 https://medium.com/@marcovillarreal_40011/creating-a-spark-standalone-cluster-with-docker-and-docker-compose-ba9d743a157f
 
-The GitHub repository is located here:
-https://miro.medium.com/max/700/1*QHJhTnHIb_T6BbHpWe9RYQ.png
-
 Also refer to the project structure that was used which may be relevant to the current project:
 [[https://miro.medium.com/max/700/1*QHJhTnHIb_T6BbHpWe9RYQ.png]]
+
+The GitHub repository is located here:
+https://miro.medium.com/max/700/1*QHJhTnHIb_T6BbHpWe9RYQ.png
 
 ### HDInsight
 Have a look at the [Microsoft Azrue Quickstart](https://docs.microsoft.com/en-us/azure/hdinsight/spark/apache-spark-jupyter-spark-sql) on how to create a Spark cluster on Azure.
