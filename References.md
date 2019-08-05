@@ -12,7 +12,7 @@ The GitHub repository is located here:
 https://github.com/mvillarrealb/docker-spark-cluster
 
 #### Cloudera Docker Container
-As an alternative to trying to build all this manually, and if you still want to use Docker Containers, you could use the {Cloudera QuickStart Image](https://www.cloudera.com/documentation/enterprise/5-6-x/topics/quickstart_docker_container.html).
+As an alternative to trying to build all this manually, and if you still want to use Docker Containers, you could use the [Cloudera QuickStart Image](https://www.cloudera.com/documentation/enterprise/5-6-x/topics/quickstart_docker_container.html).
 
 ### HDInsight
 Have a look at the [Microsoft Azrue Quickstart](https://docs.microsoft.com/en-us/azure/hdinsight/spark/apache-spark-jupyter-spark-sql) on how to create a Spark cluster on Azure.
