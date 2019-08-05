@@ -1,11 +1,11 @@
 ## Installation References
-- __Apache Spark Home Page__ - https://spark.apache.org/
-- __Demo: Installing Spark 2__ - https://app.pluralsight.com/player?course=spark-2-getting-started&author=janani-ravi&name=805f8d03-1d30-4a11-9057-fe6c4260acca&clip=5&mode=live
-- __Installing Scala and Spark on Ubuntu__ - https://medium.com/@josemarcialportilla/installing-scala-and-spark-on-ubuntu-5665ee4b62b1
-- __Installing Apache Spark on Ubuntu__ - https://medium.com/devilsadvocatediwakar/installing-apache-spark-on-ubuntu-8796bfdd0861
-- __Ubuntu install apache spark via apt-get__ - https://stackoverflow.com/questions/45276984/ubuntu-install-apache-spark-via-apt-get
-- __Installing Apache Spark on Ubuntu 17.10__ - https://linuxhint.com/install-apache-spark-ubuntu-17-10/
-- __How to Install Spark on Ubuntu__ - https://www.knowledgehut.com/blog/big-data/install-spark-on-ubuntu
+- Apache Spark Home Page - https://spark.apache.org/
+- Demo: Installing Spark 2 - https://app.pluralsight.com/player?course=spark-2-getting-started&author=janani-ravi&name=805f8d03-1d30-4a11-9057-fe6c4260acca&clip=5&mode=live
+- Installing Scala and Spark on Ubuntu - https://medium.com/@josemarcialportilla/installing-scala-and-spark-on-ubuntu-5665ee4b62b1
+- Installing Apache Spark on Ubuntu - https://medium.com/devilsadvocatediwakar/installing-apache-spark-on-ubuntu-8796bfdd0861
+- Ubuntu install apache spark via apt-get - https://stackoverflow.com/questions/45276984/ubuntu-install-apache-spark-via-apt-get
+- Installing Apache Spark on Ubuntu 17.10 - https://linuxhint.com/install-apache-spark-ubuntu-17-10/
+- How to Install Spark on Ubuntu - https://www.knowledgehut.com/blog/big-data/install-spark-on-ubuntu
 
 ## Apache Zeppelin
 When I want to do some analysis and graphing on the [Job Postings I have scraped](https://github.com/JohnnyFoulds/scrape-indeed/tree/master/ScrapeJobPostings/output) have a look at the [From Idea to Product: Customer Profiling in Apache Zeppelin with PySpark](https://www.youtube.com/watch?v=K2ZMU2VV9OM) video for some ideas how Zeppelin is used which is what I also had originally planned.
