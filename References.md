@@ -10,6 +10,14 @@
 - Dockerfile for apache/zeppelin - https://hub.docker.com/r/apache/zeppelin/dockerfile
 - Spark Cluster with Docker & docker-compose - https://github.com/mvillarrealb/docker-spark-cluster
 
+## Notepad++ Unix Line Endings
+For Dockerfiles or .sh scripts if you edit them in Notepad++ make sure they have Unix line endings:
+```
+Edit > EOL Conversion > UNIX Format
+```
+
+Also change the Notepad++ preferences to default to that under `Settings -> Preferences -> New Document`.
+
 ## Apache Zeppelin
 When I want to do some analysis and graphing on the [Job Postings I have scraped](https://github.com/JohnnyFoulds/scrape-indeed/tree/master/ScrapeJobPostings/output) have a look at the [From Idea to Product: Customer Profiling in Apache Zeppelin with PySpark](https://www.youtube.com/watch?v=K2ZMU2VV9OM) video for some ideas how Zeppelin is used which is what I also had originally planned.
 
