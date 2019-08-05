@@ -1,0 +1,2 @@
+## Distrubuted Environment
+For setting up Apache Spark in distributed review the relevant section on the [Apache Spark Fundamentals](https://app.pluralsight.com/player?course=apache-spark-fundamentals&author=justin-pihony&name=apache-spark-fundamentals-m4&clip=0&mode=live) course on how the get started on this.
