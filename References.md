@@ -1,18 +1,3 @@
-## Installation References
-- Apache Spark Home Page - https://spark.apache.org/
-- Demo: Installing Spark 2 - https://app.pluralsight.com/player?course=spark-2-getting-started&author=janani-ravi&name=805f8d03-1d30-4a11-9057-fe6c4260acca&clip=5&mode=live
-- Installing Scala and Spark on Ubuntu - https://medium.com/@josemarcialportilla/installing-scala-and-spark-on-ubuntu-5665ee4b62b1
-- Installing Apache Spark on Ubuntu - https://medium.com/devilsadvocatediwakar/installing-apache-spark-on-ubuntu-8796bfdd0861
-- Ubuntu install apache spark via apt-get - https://stackoverflow.com/questions/45276984/ubuntu-install-apache-spark-via-apt-get
-- Installing Apache Spark on Ubuntu 17.10 - https://linuxhint.com/install-apache-spark-ubuntu-17-10/
-- How to Install Spark on Ubuntu - https://www.knowledgehut.com/blog/big-data/install-spark-on-ubuntu
-- Install Zeppelin in Ubuntu systems - https://gist.github.com/pratos/b2e2937106980a867d0558cba46241b1
-- Dockerfile for apache/zeppelin - https://hub.docker.com/r/apache/zeppelin/dockerfile
-- Spark Cluster with Docker & docker-compose - https://github.com/mvillarrealb/docker-spark-cluster
-- Running Apache Zeppelin On Docker - http://bigdatums.net/2017/02/26/running-apache-zeppelin-on-docker/
-- Docker Image for Apache Zeppelin Releases - http://zeppelin.apache.org/docs/0.8.0/setup/deployment/docker.html
-- Building a Graph Data Pipeline With Zeppelin Spark and Neo4j - https://towardsdatascience.com/building-a-graph-data-pipeline-with-zeppelin-spark-and-neo4j-8b6b83f4fb70
-
 ## Notepad++ Unix Line Endings
 For Dockerfiles or .sh scripts if you edit them in Notepad++ make sure they have Unix line endings:
 ```
@@ -53,3 +38,18 @@ Have a look at the [Microsoft Azrue Quickstart](https://docs.microsoft.com/en-us
 Also look at the [Azure CLI](https://markheath.net/post/create-configure-vm-azure-cli) to write a PowerShell script that can be re-used and reduce the amount of manual steps that need to be performed.
 
 A good idea would also be to look at the [HDInsight Deep Dive: Storm, HBase, and Hive](https://app.pluralsight.com/library/courses/hdinsight-deep-dive-storm-hbase-hive/) course to just get an overview of HDInsight, although this course might be a bit outdated.
+
+## Web References
+- Apache Spark Home Page - https://spark.apache.org/
+- Demo: Installing Spark 2 - https://app.pluralsight.com/player?course=spark-2-getting-started&author=janani-ravi&name=805f8d03-1d30-4a11-9057-fe6c4260acca&clip=5&mode=live
+- Installing Scala and Spark on Ubuntu - https://medium.com/@josemarcialportilla/installing-scala-and-spark-on-ubuntu-5665ee4b62b1
+- Installing Apache Spark on Ubuntu - https://medium.com/devilsadvocatediwakar/installing-apache-spark-on-ubuntu-8796bfdd0861
+- Ubuntu install apache spark via apt-get - https://stackoverflow.com/questions/45276984/ubuntu-install-apache-spark-via-apt-get
+- Installing Apache Spark on Ubuntu 17.10 - https://linuxhint.com/install-apache-spark-ubuntu-17-10/
+- How to Install Spark on Ubuntu - https://www.knowledgehut.com/blog/big-data/install-spark-on-ubuntu
+- Install Zeppelin in Ubuntu systems - https://gist.github.com/pratos/b2e2937106980a867d0558cba46241b1
+- Dockerfile for apache/zeppelin - https://hub.docker.com/r/apache/zeppelin/dockerfile
+- Spark Cluster with Docker & docker-compose - https://github.com/mvillarrealb/docker-spark-cluster
+- Running Apache Zeppelin On Docker - http://bigdatums.net/2017/02/26/running-apache-zeppelin-on-docker/
+- Docker Image for Apache Zeppelin Releases - http://zeppelin.apache.org/docs/0.8.0/setup/deployment/docker.html
+- Building a Graph Data Pipeline With Zeppelin Spark and Neo4j - https://towardsdatascience.com/building-a-graph-data-pipeline-with-zeppelin-spark-and-neo4j-8b6b83f4fb70
