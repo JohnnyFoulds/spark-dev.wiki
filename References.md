@@ -55,3 +55,4 @@ A good idea would also be to look at the [HDInsight Deep Dive: Storm, HBase, and
 - Building a Graph Data Pipeline With Zeppelin Spark and Neo4j - https://towardsdatascience.com/building-a-graph-data-pipeline-with-zeppelin-spark-and-neo4j-8b6b83f4fb70
 - Deploy to an Azure Web App for Containers - https://docs.microsoft.com/en-us/azure/devops/pipelines/apps/cd/deploy-docker-webapp?view=azure-devops
 - Tutorial: Build a custom image and run in App Service from a private registry - https://docs.microsoft.com/en-us/azure/app-service/containers/tutorial-custom-docker-image
+- Use Apache Zeppelin notebooks with Apache Spark cluster on Azure HDInsight - https://docs.microsoft.com/en-us/azure/hdinsight/spark/apache-spark-zeppelin-notebook
