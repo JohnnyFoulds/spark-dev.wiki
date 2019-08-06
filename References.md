@@ -29,7 +29,7 @@ Also refer to the project structure that was used which may be relevant to the c
 The GitHub repository is located here:
 https://github.com/mvillarrealb/docker-spark-cluster
 
-#### Cloudera Docker Container
+### Cloudera Docker Container
 As an alternative to trying to build all this manually, and if you still want to use Docker Containers, you could use the [Cloudera QuickStart Image](https://www.cloudera.com/documentation/enterprise/5-6-x/topics/quickstart_docker_container.html).
 
 ### HDInsight
