@@ -53,3 +53,5 @@ A good idea would also be to look at the [HDInsight Deep Dive: Storm, HBase, and
 - Running Apache Zeppelin On Docker - http://bigdatums.net/2017/02/26/running-apache-zeppelin-on-docker/
 - Docker Image for Apache Zeppelin Releases - http://zeppelin.apache.org/docs/0.8.0/setup/deployment/docker.html
 - Building a Graph Data Pipeline With Zeppelin Spark and Neo4j - https://towardsdatascience.com/building-a-graph-data-pipeline-with-zeppelin-spark-and-neo4j-8b6b83f4fb70
+- Deploy to an Azure Web App for Containers - https://docs.microsoft.com/en-us/azure/devops/pipelines/apps/cd/deploy-docker-webapp?view=azure-devops
+- Tutorial: Build a custom image and run in App Service from a private registry - https://docs.microsoft.com/en-us/azure/app-service/containers/tutorial-custom-docker-image
