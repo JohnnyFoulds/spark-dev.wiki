@@ -15,7 +15,7 @@ sudo apt-get install open-vm-tools-desktop
 ```
 
 ## Install Docker
-The Docker installation package available in the official Ubuntu repository may not be the latest version. To ensure we get the latest version, we'll install Docker from the official Docker repository [ref](https://www.digitalocean.com/community/tutorials/how-to-install-and-use-docker-on-ubuntu-18-04). 
+The Docker installation package available in the official Ubuntu repository may not be the latest version. To ensure we get the latest version, we'll install Docker from the official Docker repository. [[ref]](https://www.digitalocean.com/community/tutorials/how-to-install-and-use-docker-on-ubuntu-18-04) 
 ```
 sudo apt update
 sudo apt install apt-transport-https ca-certificates curl software-properties-common
